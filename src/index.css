@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #151515;
+  font-family: Arial, sans-serif;
+}
+
+.quiz {
+  width: 420px;
+  padding: 30px;
+  border-radius: 20px;
+  background: #222;
+  color: white;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+
+.quiz h1 {
+  margin-bottom: 20px;
+  color: lightblue;
+}
+
+.quiz h2 {
+  margin-top: 25px  ;
+  margin-bottom: 25px;
+  font-size: 22px;
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
